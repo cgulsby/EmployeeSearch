@@ -1,5 +1,5 @@
 // Compile using the following command:
-// gcc EmployeeMain.c EmployeeTable.c EmployeeOne.c
+// gcc EmployeeMain.c EmployeeTable.c EmployeeTwo.c
 
 #include "Employee.h"
 #include <stdio.h>
